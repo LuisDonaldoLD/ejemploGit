@@ -1,0 +1,1 @@
+console.writelLine(Hola mundo).
